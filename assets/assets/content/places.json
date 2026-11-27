@@ -1,0 +1,170 @@
+[
+  {
+    "id": "tirumala",
+    "name": {
+      "en": "Tirumala Venkateswara Temple",
+      "hi": "तिरुमला वेंकटेश्वर मंदिर",
+      "te": "తిరుమల వేంకటేశ్వర ఆలయం"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "tirupati",
+    "name": {
+      "en": "Tirupati",
+      "hi": "तिरुपति",
+      "te": "తిరుపతి"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "tiruchanoor",
+    "name": {
+      "en": "Tiruchanoor",
+      "hi": "तिरुचानूर",
+      "te": "తిరుచానూరు"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "govindaraja",
+    "name": {
+      "en": "Govindaraja Swamy",
+      "hi": "गोविंदराज मंदिर",
+      "te": "గోవిందరాజ స్వామి"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "kapila_theertham",
+    "name": {
+      "en": "Kapila Theertham",
+      "hi": "कपिला तीर्थम्",
+      "te": "కపిల తీర్థం"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "srikalahasti",
+    "name": {
+      "en": "Srikalahasti",
+      "hi": "श्रीकालहस्ति मंदिर",
+      "te": "శ్రీకాళహస్తి"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "kanipakam",
+    "name": {
+      "en": "Kanipakam",
+      "hi": "काणिपाकम",
+      "te": "కాణిపాకం"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "ahobilam",
+    "name": {
+      "en": "Ahobilam",
+      "hi": "अहोबिलम",
+      "te": "అহోబిలం"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "mahanandi",
+    "name": {
+      "en": "Mahanandi",
+      "hi": "महानंदी",
+      "te": "మహానంది"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "yaganti",
+    "name": {
+      "en": "Yaganti",
+      "hi": "यागंटी",
+      "te": "యాగంటి"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "srisailam",
+    "name": {
+      "en": "Srisailam",
+      "hi": "श्रीशैलम",
+      "te": "శ్రీశైలం"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  },
+  {
+    "id": "mantralayam",
+    "name": {
+      "en": "Mantralayam",
+      "hi": "मंत्रालयम",
+      "te": "మంత్రాలయం"
+    },
+    "verified": false,
+    "source_url": "",
+    "verified_on": null,
+    "timings": "",
+    "fee": "",
+    "dress_code": ""
+  }
+]
